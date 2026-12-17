@@ -33,8 +33,9 @@ node test/wallet.mjs                        # гаманцевий шар
 node test/exposure.mjs                      # аудит експозиції
 ```
 
-`vectors/` містить сирий дамп ACVP і нарізані по наборах `kat-*.json` (генерується
-`node test/extract.mjs` з вантажених дампів).
+У репо лежать лише вектори, потрібні для команд вище (12 наборів для keyGen і SHAKE-128s для
+sigVer/sigGen) плюс логи-свідоцтва. Сирі дампи ACVP (133 MB) не перерозповсюджуються звідси —
+як їх нарізати самостійно, описано у [`vectors/README.md`](../vectors/README.md).
 
 ## CLI
 

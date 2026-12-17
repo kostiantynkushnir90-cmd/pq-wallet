@@ -34,7 +34,7 @@ the standard the same way. Section 7 of the design document lists exactly which 
 No dependencies — Node ≥ 20 only (`node:crypto` provides SHAKE128/256 and HMAC).
 
 ```sh
-git clone <this repo> && cd pq-wallet
+git clone https://github.com/kostiantynkushnir90-cmd/pq-wallet.git && cd pq-wallet
 node test/kat.mjs                 # keyGen + sigVer for SLH-DSA-SHAKE-128s
 node test/kat.mjs --suite=siggen  # 52 signature vectors, byte-exact
 node test/kat.mjs --suite=keygen --set=SHA2-256f   # keyGen works for all 12 sets
