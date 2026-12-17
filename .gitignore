@@ -1,0 +1,14 @@
+# Upstream ACVP dumps are ~133 MB and are not redistributed from this repository.
+# Regenerate the slices with: node test/extract.mjs --all   (see vectors/README.md)
+vectors/*
+!vectors/README.md
+!vectors/kat-keygen-*.json
+!vectors/kat-sigver-shake128s.json
+!vectors/kat-siggen-shake128s.json
+!vectors/bench.out
+!vectors/all-sets-12x52.summary
+!vectors/siggen-*.log
+
+node_modules/
+*.tmp
+.DS_Store

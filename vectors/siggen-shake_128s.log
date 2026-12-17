@@ -1,0 +1,17 @@
+   tg25 tc214: 4417 ms, 2 185 942 SHAKE calls
+sigGen tg25 external/pure det=true: 7/7
+   tg26 tc221: 3900 ms, 2 185 987 SHAKE calls
+sigGen tg26 external/preHash det=true: 12/12
+   tg34 tc292: 3972 ms, 2 185 957 SHAKE calls
+sigGen tg34 internal/- det=true: 7/7
+   tg61 tc526: 4052 ms, 2 185 957 SHAKE calls
+sigGen tg61 external/pure det=false: 7/7
+   tg62 tc533: 4047 ms, 2 185 912 SHAKE calls
+sigGen tg62 external/preHash det=false: 12/12
+   tg70 tc604: 3964 ms, 2 185 942 SHAKE calls
+sigGen tg70 internal/- det=false: 7/7
+sign/external/pure: n=14 median=4029.1ms p95=4416.8ms
+sign/external/preHash: n=24 median=3929.8ms p95=4059.2ms
+sign/internal/undefined: n=14 median=3973.2ms p95=4121.5ms
+
+PASS 52  FAIL 0

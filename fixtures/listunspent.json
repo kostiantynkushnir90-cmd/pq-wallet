@@ -1,0 +1,37 @@
+[
+ {
+  "txid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "vout": 0,
+  "amount": "0.5",
+  "scriptPubKey": "76a914111111111111111111111111111111111111111188ac",
+  "desc": "pkh([d3/44h/0h/0h]xpub/0/*)"
+ },
+ {
+  "txid": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "vout": 1,
+  "amount": "1.25",
+  "scriptPubKey": "51201212121212121212121212121212121212121212121212121212121212121212",
+  "desc": "tr([d3/86h/0h/0h]xpub/0/*)"
+ },
+ {
+  "txid": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "vout": 2,
+  "amount": "0.001",
+  "scriptPubKey": "21060606060606060606060606060606060606060606060606060606060606060606ac",
+  "desc": "pk(02..)"
+ },
+ {
+  "txid": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "vout": 0,
+  "amount": "3.0",
+  "scriptPubKey": "00201414141414141414141414141414141414141414141414141414141414141414",
+  "desc": "wsh(sortedmulti(2,..))"
+ },
+ {
+  "txid": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "vout": 3,
+  "amount": "0.25",
+  "scriptPubKey": "00141515151515151515151515151515151515151515",
+  "desc": "wpkh([d3/84h/0h/0h]xpub/0/*)"
+ }
+]

@@ -1,0 +1,25 @@
+set                   keygen ms   sign ms  verify ms   sig B  hashes/sign
+SLH-DSA-SHAKE-128s: keygen 287743 hashes, verify 2099
+SLH-DSA-SHAKE-128s        500.1    3934.3        4.4    7856      2185912
+SLH-DSA-SHAKE-128f: keygen 4495 hashes, verify 6276
+SLH-DSA-SHAKE-128f          8.6     184.6       11.8   17088       104922
+SLH-DSA-SHAKE-192s: keygen 418815 hashes, verify 3162
+SLH-DSA-SHAKE-192s        711.0    6756.7        6.5   16224      3766860
+SLH-DSA-SHAKE-192f: keygen 6543 hashes, verify 8652
+SLH-DSA-SHAKE-192f          9.8     293.5       16.4   35664       168881
+SLH-DSA-SHAKE-256s: keygen 274943 hashes, verify 4454
+SLH-DSA-SHAKE-256s        470.5    5848.0        9.0   29792      3280335
+SLH-DSA-SHAKE-256f: keygen 17183 hashes, verify 9197
+SLH-DSA-SHAKE-256f         28.8     599.0       15.6   49856       345279
+SLH-DSA-SHA2-128s: keygen 287743 hashes, verify 2069
+SLH-DSA-SHA2-128s         653.1    4978.3        4.8    7856      2185957
+SLH-DSA-SHA2-128f: keygen 4495 hashes, verify 6411
+SLH-DSA-SHA2-128f           9.1     251.0       15.8   17088       104952
+SLH-DSA-SHA2-192s: keygen 418815 hashes, verify 3102
+SLH-DSA-SHA2-192s         988.7    9059.7        6.7   16224      3766830
+SLH-DSA-SHA2-192f: keygen 6543 hashes, verify 9072
+SLH-DSA-SHA2-192f          15.7     409.0       21.7   35664       168836
+SLH-DSA-SHA2-256s: keygen 274943 hashes, verify 4409
+SLH-DSA-SHA2-256s         638.9    8033.1       10.6   29792      3280305
+SLH-DSA-SHA2-256f: keygen 17183 hashes, verify 9122
+SLH-DSA-SHA2-256f          40.8     824.3       22.0   49856       345324

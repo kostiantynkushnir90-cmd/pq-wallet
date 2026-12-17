@@ -1,0 +1,6 @@
+# Shell scripts must stay LF: a CRLF shebang line makes them unrunnable on Linux.
+* text=auto eol=lf
+*.sh text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
