@@ -43,6 +43,30 @@ node test/exposure.mjs            # exposure auditor: 27 assertions
 sh test/run-all.sh                # everything above in one go
 ```
 
+### Cross-implementation checks
+
+`tools/xvec.mjs` turns this implementation into one side of a differential test: it emits flat
+JSONL records (sorted keys, lowercase hex, no nesting) that any other implementation can be asked
+to match, and diffs the two files with a byte offset for the first difference.
+
+```sh
+node tools/xvec.mjs emit --suite=keygen --set=SHAKE-128s --limit=8 --out=ours.jsonl
+node tools/xvec.mjs emit --suite=siggen --set=SHAKE-128s --limit=8 --out=ours.jsonl
+node tools/xvec.mjs diff --mine=ours.jsonl --theirs=theirs.jsonl --fields=pk,sig
+```
+
+The `diff` output distinguishes a length disagreement from a content one, and for a content
+difference names the record, the field and the first differing byte:
+
+```
+sig: match 10  mismatch 2
+  ✗ siggen/25/215 sig: differs at byte 300 (0xed vs 0xad) of 7856
+  ✗ siggen/26/221 sig: length 7852 vs ours 7856
+```
+
+`--inputs-only` emits the challenge without our answers, so a foreign implementation never sees the
+expected value it is supposed to reproduce.
+
 Expected last line: `PASS 52  FAIL 0` (sigGen), `PASS 74  FAIL 0` (wallet). The 12-set sigGen sweep is
 `sh test/all-sets.sh`; its recorded output for all 12 sets is checked in at
 `vectors/all-sets-12x52.summary` and `vectors/siggen-*.log`.
